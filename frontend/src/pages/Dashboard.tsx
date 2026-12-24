@@ -341,12 +341,16 @@ export function Dashboard() {
                 <ResponsiveContainer width="100%" height="100%">
                   <BarChart
                     data={dados.professoresPorMateria}
-                    margin={{ top: 8, right: 4, left: -12, bottom: 16 }}
+                    margin={{ top: 8, right: 4, left: -12, bottom: 0 }}
                   >
                     <CartesianGrid vertical={false} stroke={grid} />
                     <XAxis
                       dataKey="disciplina"
                       interval={0}
+                      angle={-45}
+                      textAnchor="end"
+                      height={84}
+                      padding={{ left: 32 }}
                       tickFormatter={truncarDisciplina}
                       tick={{ ...AXIS_TICK, fill: tick }}
                       tickLine={false}
